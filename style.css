@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+}
+
+.card {
+    border-radius: 15px;
+    border: none;
+}
+
+.student-card {
+    border-radius: 15px;
+}
+
+button {
+    margin-right: 5px;
+}
